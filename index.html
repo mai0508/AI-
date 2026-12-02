@@ -6,7 +6,9 @@
   <meta name="description" content="ひとりで美容サロンを運営するあなたへ。SNS投稿、予約・問い合わせ対応、事務作業を整理するAI活用サポート。">
   <title>AI Business Support | 自分の時間を取り戻すAI活用</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
   <style>
     /* 比較表・プロフィールの表示補正（他のセクションには影響しません） */
     #difference .table-scroll{overflow-x:auto;border-radius:15px;box-shadow:0 12px 35px rgba(25,57,65,.08)}
@@ -115,7 +117,14 @@
       <article class="step-card"><span class="step-number">04</span><span class="step-icon">✓</span><h3>小さく導入開始</h3><p>納得したうえで小さな業務から試し、必要に応じて調整します。</p></article>
     </div></div></section>
 
-    <section class="section cta-section" id="consultation" aria-labelledby="cta-title"><div class="container cta-inner"><span class="section-kicker">08 / START WITH A CONVERSATION</span><div class="cta-decoration" aria-hidden="true">✳</div><h2 id="cta-title">仕事を減らすために、<br>まず仕事を整理しませんか？</h2><p>AIを使いこなすことが目的ではありません。<br>あなたが本来の仕事に集中できる環境を、<br class="desktop-only">一緒に考えることから始めます。</p><div class="consultation-info"><strong>無料相談について</strong><span>現在、相談受付方法・所要時間・料金条件を準備中です。<br>申込フォームや予約リンクはまだ設置していません。</span></div><span class="cta-status">受付準備中 ─ 詳細決定後にご案内します</span></div></section>
+    <section class="section cta-section" id="consultation" aria-labelledby="cta-title"><div class="container cta-inner"><span class="section-kicker">08 / START WITH A CONVERSATION</span><div class="cta-decoration" aria-hidden="true">✳</div><h2 id="cta-title">仕事を減らすために、<br>まず仕事を整理しませんか？</h2><p>AIを使いこなすことが目的ではありません。<br>あなたが本来の仕事に集中できる環境を、<br class="desktop-only">一緒に考えることから始めます。</p><form id="contact-form" class="contact-form">
+<h3>無料相談フォーム（学習用）</h3><p>架空の情報のみ入力してください。実際の相談受付は行っていません。</p>
+<label>お名前（必須）<input name="name" required maxlength="100" autocomplete="off"></label>
+<label>メールアドレス（必須）<input name="email" type="email" required maxlength="254" autocomplete="off"></label>
+<label>お問い合わせ内容（必須）<textarea name="message" required maxlength="2000" rows="5"></textarea></label>
+<label class="contact-consent"><input type="checkbox" name="consent" required> 学習用スプレッドシートに架空の入力内容が保存されることに同意します。</label>
+<button class="btn btn-primary" type="submit">テスト送信する</button><p id="contact-status" role="status" aria-live="polite"></p>
+</form></div></section>
 
     <section class="section support-section" id="support" aria-labelledby="support-title"><div class="container support-grid"><div><span class="section-kicker">09 / LONG-TERM SUPPORT</span><h2 id="support-title">導入して終わりではなく、<br><em>使い続けられる</em>仕組みへ。</h2><p>AIツールは、導入するだけでは業務改善につながりません。導入後も業務の変化を確認しながら、使いにくい部分を調整していくことが大切です。</p><p class="disclaimer">※以下は継続サポートの企画案です。提供内容・契約期間は未確定です。</p></div><div class="support-list"><div><span>01</span>導入後の操作・運用相談</div><div><span>02</span>定期的な業務の振り返り</div><div><span>03</span>作業時間の導入前後比較</div><div><span>04</span>追加で効率化できる業務の検討</div><div><span>05</span>自分で運用するためのマニュアル整備</div></div></div></section>
   </main>
